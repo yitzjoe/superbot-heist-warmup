@@ -1,0 +1,15 @@
+{
+  "name": "superbot-heist-warmup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exploit kit that takes tiers 1 to 3 of the Tendrelo vault in seven requests",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node main.ts",
+    "test:e2e": "bash test/e2e.sh"
+  },
+  "license": "MIT"
+}
